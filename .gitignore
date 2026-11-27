@@ -23,6 +23,7 @@ src-tauri/gen
 src-tauri/generated-icons/
 src-tauri/generated-binaries/*
 !src-tauri/generated-binaries/README.md
+src-tauri/binaries/aria2-next-*
 
 # TypeScript build info
 *.tsbuildinfo
